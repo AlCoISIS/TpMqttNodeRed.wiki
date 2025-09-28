@@ -2,7 +2,8 @@
 
 This circuit involves a combination of a pushbutton, a resistor, an LED, a temperature-humidity sensor module, and multiple FireBeetle ESP32 microcontrollers. The circuit is designed to interact with the environment by reading temperature and humidity data, and it includes a simple LED indicator that can be controlled via a pushbutton. The ESP32 microcontrollers serve as the central processing units, interfacing with the sensor and controlling the LED.
 
-<img width="3000" height="2419" alt="circuit_imageHighRes" src="https://github.com/user-attachments/assets/cafaff99-c983-40bd-82fb-9e4815580b84" />
+<img width="975" height="786" alt="image" src="https://github.com/user-attachments/assets/e251487e-077d-4fdf-8403-f079dfd1bd77" />
+
 
 ## Component List
 
