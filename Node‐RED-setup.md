@@ -13,6 +13,13 @@ Import the file "**flowsTpMqttNodeRed.js**", located in this repository. You sho
 <img width="363" height="553" alt="image" src="https://github.com/user-attachments/assets/3d9f626e-ea8c-4fd6-977e-fbe4a8d18fe2" />
 <img width="1194" height="640" alt="image" src="https://github.com/user-attachments/assets/d7b187b9-8594-46da-87f0-1b07025b1835" />
 
+# Open the dashboard : 
+
+<img width="375" height="264" alt="image" src="https://github.com/user-attachments/assets/c6a6fa2d-01ff-45a4-b609-691e982ebf6a" />
+
+<img width="334" height="275" alt="image" src="https://github.com/user-attachments/assets/01b2ff9c-b442-4ced-8bf0-55c4d47f1c35" />
+
+
 
 
  
