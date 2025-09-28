@@ -73,3 +73,5 @@ This circuit involves a combination of a pushbutton, a resistor, an LED, a tempe
 - **VCC** is connected to **3V3** of a FireBeetle ESP32.
 - **GND** is connected to **GND** of a FireBeetle ESP32.
 - **DOUT** is connected to **D2/IO25** of a FireBeetle ESP32.
+
+<img width="975" height="786" alt="image" src="https://github.com/user-attachments/assets/e2762ac4-fcfb-444b-9f18-27e64cef23b2" />
