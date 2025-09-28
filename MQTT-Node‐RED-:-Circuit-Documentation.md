@@ -1,5 +1,3 @@
-# MQTT Node-RED : Circuit Documentation
-
 ## Summary
 
 This circuit involves a combination of a pushbutton, a resistor, an LED, a temperature-humidity sensor module, and multiple FireBeetle ESP32 microcontrollers. The circuit is designed to interact with the environment by reading temperature and humidity data, and it includes a simple LED indicator that can be controlled via a pushbutton. The ESP32 microcontrollers serve as the central processing units, interfacing with the sensor and controlling the LED.
