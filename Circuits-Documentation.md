@@ -4,6 +4,10 @@ This circuit involves a combination of a pushbutton, a resistor, an LED, a tempe
 
 <img width="975" height="786" alt="image" src="https://github.com/user-attachments/assets/9fbf3d5a-4b1a-4f2b-b008-e83c56570cc1" />
 
+<img width="859" height="416" alt="image" src="https://github.com/user-attachments/assets/d5c67ba9-1cc5-4cbf-83af-7cc49d8bcdf1" />
+
+***
+
 ## Component List
 
 - **Pushbutton**
@@ -74,5 +78,5 @@ This circuit involves a combination of a pushbutton, a resistor, an LED, a tempe
 - **GND** is connected to **GND** of a FireBeetle ESP32.
 - **DOUT** is connected to **D2/IO25** of a FireBeetle ESP32.
 
-<img width="859" height="416" alt="image" src="https://github.com/user-attachments/assets/d5c67ba9-1cc5-4cbf-83af-7cc49d8bcdf1" />
+
 
