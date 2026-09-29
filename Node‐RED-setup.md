@@ -6,7 +6,7 @@ Once Node-RED is installed, load the flowfuse dashboard palette :
 
 <img width="642" height="376" alt="image" src="https://github.com/user-attachments/assets/8fda7930-6f62-4426-aa87-ea179ba73d8d" />
 
-# Flows : Import nodes from file
+# Flows : Import nodes from file (only if necessary)
 
 Import the file "**flowsTpMqttNodeRed.js**", located in this repository. You should be able to see your nodes as below. Click on "deploy".
 
